@@ -1,0 +1,7 @@
+/public/
+/resources/_gen/
+/.hugo_build.lock
+
+# Private tooling, notes, inbox and digests. They reference internal systems
+# and must never be committed or pushed.
+/private/

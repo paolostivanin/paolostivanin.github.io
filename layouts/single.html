@@ -1,0 +1,30 @@
+{{ define "main" }}
+{{- $isPost := in site.Params.mainSections .Section }}
+<article class="post">
+  <header class="post-header">
+    <h1>{{ .Title }}</h1>
+    {{- if $isPost }}
+    <p class="meta">
+      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
+      <span>{{ .ReadingTime }} min read</span>
+      <a class="section" href="{{ .CurrentSection.RelPermalink }}">{{ .Section }}</a>
+      {{- range .GetTerms "tags" }}
+      <a class="tag" href="{{ .RelPermalink }}">#{{ .Title }}</a>
+      {{- end }}
+      {{- if .Draft }}<span class="badge">draft</span>{{ end }}
+    </p>
+    {{- end }}
+  </header>
+
+  <div class="content">
+    {{ .Content }}
+  </div>
+
+  {{- if $isPost }}
+  <nav class="post-nav" aria-label="more posts">
+    <span>{{ with .NextInSection }}<a href="{{ .RelPermalink }}">← {{ .Title }}</a>{{ end }}</span>
+    <span>{{ with .PrevInSection }}<a href="{{ .RelPermalink }}">{{ .Title }} →</a>{{ end }}</span>
+  </nav>
+  {{- end }}
+</article>
+{{ end }}

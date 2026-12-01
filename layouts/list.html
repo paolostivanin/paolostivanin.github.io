@@ -1,0 +1,16 @@
+{{ define "main" }}
+<header class="page-header">
+  <h1>{{ if eq .Kind "term" }}<span class="accent">#</span>{{ .Title }}{{ else }}<span class="accent">~/</span>{{ .Section }}{{ end }}</h1>
+  {{- with .Description }}
+  <p class="tagline">{{ . }}</p>
+  {{- end }}
+  {{- with .OutputFormats.Get "rss" }}
+  <p class="feed"><a href="{{ .RelPermalink }}">rss feed for this {{ if eq $.Kind "term" }}tag{{ else }}section{{ end }}</a></p>
+  {{- end }}
+</header>
+{{- if .Pages }}
+{{ partial "post-list.html" .Pages }}
+{{- else }}
+<p class="empty">Nothing here yet.</p>
+{{- end }}
+{{ end }}

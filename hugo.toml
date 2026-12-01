@@ -1,0 +1,62 @@
+baseURL = "https://paolostivanin.github.io/"
+locale = "en-US"
+title = "Paolo Stivanin"
+copyright = "Paolo Stivanin"
+enableRobotsTXT = true
+buildDrafts = false
+buildFuture = false
+capitalizeListTitles = false
+
+[pagination]
+  pagerSize = 20
+
+[taxonomies]
+  tag = "tags"
+
+[outputs]
+  home = ["HTML", "RSS"]
+  # Every section and every tag also has its own index.xml (Hugo default).
+  # openSUSE Planet reads /tags/opensuse/index.xml.
+
+[services.rss]
+  limit = 30
+
+[caches]
+  [caches.images]
+    dir = ":cacheDir/images"
+
+[markup]
+  [markup.highlight]
+    noClasses = false
+  [markup.goldmark.renderer]
+    unsafe = false
+  # Keep ' and " (and -- and ...) exactly as typed: no curly quotes, no dashes.
+  [markup.goldmark.extensions.typographer]
+    disable = true
+
+[[menus.main]]
+  name = "work"
+  pageRef = "/work"
+  weight = 10
+[[menus.main]]
+  name = "packaging"
+  pageRef = "/packaging"
+  weight = 20
+[[menus.main]]
+  name = "personal"
+  pageRef = "/personal"
+  weight = 30
+[[menus.main]]
+  name = "tags"
+  pageRef = "/tags"
+  weight = 40
+[[menus.main]]
+  name = "about"
+  pageRef = "/about"
+  weight = 50
+
+[params]
+  description = "Security QA engineer. FIPS, Common Criteria, openQA, and flaky tests."
+  intro = "I get paid to distrust green tests."
+  github = "https://github.com/paolostivanin"
+  mainSections = ["work", "packaging", "personal"]

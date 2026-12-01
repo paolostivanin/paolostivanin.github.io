@@ -1,0 +1,11 @@
+<header class="site-header">
+  <a class="logo" href="{{ "/" | relURL }}" aria-label="{{ site.Title }}, home"><span class="user">paolo@stivanin</span><span class="dim">:</span><span class="path">~</span><span class="dim">$</span><span class="cursor" aria-hidden="true"></span></a>
+  <nav aria-label="main">
+    {{- $current := . }}
+    {{- range site.Menus.main }}
+      {{- $active := $current.IsMenuCurrent "main" . }}
+      {{- with .Page }}{{ if and (ne .Section "") (eq .Section $current.Section) }}{{ $active = true }}{{ end }}{{ end }}
+      <a href="{{ .URL }}"{{ if $active }} class="active" aria-current="page"{{ end }}>{{ .Name }}</a>
+    {{- end }}
+  </nav>
+</header>
