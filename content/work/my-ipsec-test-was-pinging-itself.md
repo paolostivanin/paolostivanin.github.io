@@ -1,7 +1,7 @@
 ---
 title: "My IPsec test was pinging itself"
 date: 2026-12-01T10:00:00+01:00
-tags: ["opensuse", "security", "openqa", "ipsec", "common-criteria"]
+tags: ["security", "openqa", "ipsec", "common-criteria"]
 summary: "Every ESP cipher case in our Common Criteria IPsec test reported Okay. None of them had built an IPsec SA."
 ---
 

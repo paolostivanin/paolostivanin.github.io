@@ -1,7 +1,7 @@
 ---
 title: "How I use an AI agent to triage openQA failures, and where it was wrong"
 date: 2026-12-01T09:00:00+01:00
-tags: ["opensuse", "openqa", "ai", "qa", "flaky-tests"]
+tags: ["openqa", "ai", "qa", "flaky-tests"]
 summary: "An AI agent does the boring half of test-failure triage for me. It's also confidently wrong often enough that every conclusion goes through evidence first."
 ---
 

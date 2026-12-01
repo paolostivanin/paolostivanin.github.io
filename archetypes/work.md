@@ -2,7 +2,7 @@
 title: "{{ replace .File.ContentBaseName "-" " " | title }}"
 date: {{ .Date }}
 draft: true
-tags: ["opensuse", "security", "openqa"]
+tags: ["security", "openqa"]
 summary: ""
 ---
 
