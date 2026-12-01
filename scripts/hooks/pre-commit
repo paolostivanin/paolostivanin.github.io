@@ -1,0 +1,15 @@
+#!/bin/bash
+# Enabled with: git config core.hooksPath scripts/hooks
+set -e
+root=$(git rev-parse --show-toplevel)
+
+# Never let anything from private/ in, even if .gitignore gets edited.
+if git diff --cached --name-only | grep -q '^private/'; then
+    echo "pre-commit: refusing to commit files under private/" >&2
+    exit 1
+fi
+
+files=$(git diff --cached --name-only --diff-filter=ACM -- 'content/*.md' 'content/**/*.md')
+[ -z "$files" ] && exit 0
+# shellcheck disable=SC2086
+exec "$root/scripts/scrub-check.sh" $files
