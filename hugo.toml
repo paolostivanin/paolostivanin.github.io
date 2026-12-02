@@ -39,8 +39,8 @@ capitalizeListTitles = false
   pageRef = "/work"
   weight = 10
 [[menus.main]]
-  name = "packaging"
-  pageRef = "/packaging"
+  name = "opensource"
+  pageRef = "/opensource"
   weight = 20
 [[menus.main]]
   name = "personal"
@@ -59,4 +59,4 @@ capitalizeListTitles = false
   description = "Security QA engineer. FIPS, Common Criteria, openQA, and flaky tests."
   intro = "I get paid to distrust green tests."
   github = "https://github.com/paolostivanin"
-  mainSections = ["work", "packaging", "personal"]
+  mainSections = ["work", "opensource", "personal"]

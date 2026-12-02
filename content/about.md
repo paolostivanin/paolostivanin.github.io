@@ -13,7 +13,7 @@ does what its FIPS 140-3 and Common Criteria certificates promise, on x86_64,
 aarch64, s390x and ppc64le. When a test passes, I want to know why. When it
 fails one time in thirty, I want to know that too.
 
-By night I package software for openSUSE, maintain
+By night I package software for openSUSE, send fixes upstream, maintain
 [OTPClient](https://github.com/paolostivanin/OTPClient) and
 [libcotp](https://github.com/paolostivanin/libcotp), and take apart whatever in
 my house talks over the network.
@@ -22,7 +22,8 @@ my house talks over the network.
 
 - **Work:** one post a month about something I fixed or found in security QA,
   with links to the public pull requests.
-- **Packaging:** now and then, a roundup of my openSUSE package updates.
+- **Open source:** now and then, a roundup of my openSUSE package updates and
+  the fixes I send upstream.
 - **Personal:** side projects, when there is something worth telling.
 
 ## Elsewhere
