@@ -64,7 +64,7 @@ code, pre, kbd, samp, h1, h2, h3, h4, th, .site-header, .meta, .tagline, .label,
 
 .logo { font-weight: 600; color: var(--fg-strong); white-space: nowrap; }
 .logo:hover { color: var(--fg-strong); text-decoration: none; }
-.logo .user { color: var(--accent); }
+.logo .cmd { color: var(--accent); }
 .logo .dim { color: var(--muted); }
 .logo .path { color: var(--fg); }
 
